@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saibaba - Live Darshan Shirdi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Marcellus&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  
+</head>
+<body>
+  <header class="site-header" aria-label="Primary">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Home">
+        <img src="images/logo.png" alt="Shri Saibaba" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">Saibaba Darshan Live</span>
+          <span class="brand-sub">Live Shirdi Darshan</span>
+        </div>
+      </a>
+
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav id="primaryNav" class="nav" role="navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#live" class="nav-link">Live Darshan</a>
+        <a href="#timings" class="nav-link">Timings</a>
+        <a href="#aartis" class="nav-link">Aartis</a>
+        <a href="#gallery" class="nav-link">Nearby Places</a>
+        <a href="#cabservice" class="nav-link">Cab Service</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-label="Hero">
+      <div class="hero-media">
+        <div class="hero-overlay"></div>
+        <img src="images/10.png" alt="Shirdi Temple" />
+      </div>
+      <div class="container hero-content">
+        <a href="#live" class="btn btn-primary btn-sm cta-hero">Watch Live Darshan</a>
+        <a href="#cabservice" class="btn btn-outline btn-sm cta-hero">Click for Cab Service</a>
+      </div>
+    </section>
+
+    <section id="live" class="section live" aria-label="Live Shirdi Darshan">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Live Shirdi Darshan</h2>
+          <p class="section-sub">Join the live stream from the holy shrine of Shri Saibaba.</p>
+        </div>
+        <div class="video-wrap">
+          <div class="video-16x9">
+            <iframe id="liveFrame" src="https://www.youtube.com/embed/live_stream?channel=UCNGE1mV2DBLjbryJSU1c0NA&autoplay=0&rel=0&modestbranding=1&playsinline=1" title="Live Shirdi Darshan" frameborder="0" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="timings" class="section timings" aria-label="Darshan Timings">
+      <div class="container grid-2">
+        <div>
+          <h2 class="section-title">Darshan Timings</h2>
+          <ul class="list">
+            <li>Temple Opens: 4:00 AM</li>
+            <li>Kakad Aarti: 4:30 AM</li>
+            <li>Afternoon Darshan: 1:00 PM - 6:00 PM</li>
+            <li>Shej Aarti: 10:30 PM</li>
+          </ul>
+        </div>
+        <div class="card highlight">
+          <h3>Visitor Guidelines</h3>
+          <ul class="list small">
+            <li>Maintain silence inside the temple.</li>
+            <li>Follow queue instructions from volunteers.</li>
+            <li>Photography may be restricted in sanctum.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="aartis" class="section aartis" aria-label="Aarti Schedule">
+  <div class="container">
+    <h2 class="section-title">🕉️ Aarti Schedule 🕉️</h2>
+    <p class="section-sub">Experience the divine rhythm of Shirdi Sai Baba’s daily worship.</p>
+
+    <div class="aarti-grid">
+      <div class="aarti-card">
+        <div class="aarti-icon">
+          <img src="images/kakadarti-removebg-preview.png" alt="Kakad Aarti">
+        </div>
+        <h3>Kakad Aarti</h3>
+        <p class="time">⏰ 5:15 AM IST</p>
+        <p class="desc">Early morning Aarti to awaken Baba and begin the day with devotion.</p>
+      </div>
+
+      <div class="aarti-card">
+        <div class="aarti-icon">
+          <img src="images/afternoon-removebg-preview.png" alt="Madhyan Aarti">
+        </div>
+        <h3>Madhyan Aarti</h3>
+        <p class="time">⏰ 12:00 PM IST</p>
+        <p class="desc">Performed at noon, expressing gratitude for Baba’s blessings.</p>
+      </div>
+
+      <div class="aarti-card">
+        <div class="aarti-icon">
+          <img src="images/eve-removebg-preview.png" alt="Dhoop Aarti">
+        </div>
+        <h3>Dhoop Aarti</h3>
+        <p class="time">⏰ 6:30 PM IST</p>
+        <p class="desc">Evening Aarti offered with lamps, symbolizing light and peace.</p>
+      </div>
+
+      <div class="aarti-card">
+        <div class="aarti-icon">
+          <img src="images/night_10-removebg-preview.png" alt="Shej Aarti">
+        </div>
+        <h3>Shej Aarti</h3>
+        <p class="time">⏰ 10:00 PM IST</p>
+        <p class="desc">The final Aarti before Baba’s rest, offering calmness and surrender.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- ✅ Nearby Places Section -->
+    <section id="gallery" class="section gallery" aria-label="Nearby Places">
+      <div class="container">
+        <h2 class="section-title">Nearby Places to Visit</h2>
+        <p class="section-sub">Explore spiritual and historic destinations around Shirdi.</p>
+
+        <div class="gallery-grid nearby-grid">
+          <a href="https://maps.app.goo.gl/bJWwrXpvJkSvWcSZ7" target="_blank" class="place-card">
+            <img src="images/shani.jpeg" alt="Shani Shingnapur Temple">
+            <h3>Shani Shingnapur</h3>
+          </a>
+          <a href="https://maps.app.goo.gl/xhY1Rmx7LwZ58zAC9" target="_blank" class="place-card">
+            <img src="images/nashik.jpeg" alt="Nashik City">
+            <h3>Nashik</h3>
+          </a>
+          <a href="https://maps.app.goo.gl/xXcAc6d6jKUnMfJcA" target="_blank" class="place-card">
+            <img src="images/sambhajinagar.jpeg" alt="Sambhajinagar Caves">
+            <h3>Sambhajinagar</h3>
+          </a>
+          <a href="https://maps.app.goo.gl/X3qDpaDqPfZ8mvmZ6" target="_blank" class="place-card">
+            <img src="images/pune.jpeg" alt="Pune City">
+            <h3>Pune</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🚖 Cab Service Section -->
+    <section id="cabservice" class="section cab-service" aria-label="Sai Bhagwai Cars">
+      <div class="container cab-container">
+        <h2 class="section-title">Cab Service Available</h2>
+        <p class="section-sub">For temple and nearby trips — safe and comfortable rides by <strong>Sai Bhagwati Cars</strong>.</p>
+        <div class="cab-details">
+          <p><strong>Contact:</strong> 9766478365</p>
+          <a href="https://wa.me/919766478365?text=Hello%20Sai%20Bhagtwai%20Cars,%20I%20want%20to%20book%20a%20cab%20from%20Shirdi." target="_blank" class="btn btn-primary cab-btn">
+            💬 Book Now on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-label="Contact">
+      <div class="container grid-2">
+        <div>
+          <h2 class="section-title">Contact</h2>
+          <ul class="list">
+            <li>Email: saibabadarshanlive@gmail.com</li>
+            <li>Phone: +91-8421882741</li>
+            <li>Address: Shirdi, Maharashtra, India</li>
+          </ul>
+        </div>
+        <div class="map">
+          <iframe title="Shirdi Map" src="https://www.google.com/maps?q=Shirdi%2C%20Maharashtra&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+    
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div class="footer-brand">
+        <span class="brand-title">Saibaba Darshan Live</span>
+        <span class="brand-sub"> © 2025 Prathmesh Shirsath — All Rights Reserved.</span>
+         
+      </div>
+      <div class="footer-links">
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+  </div>
+<section class="digital-prasad">
+  <h2>🌸 Offer Your Prasad & Prayer</h2>
+  <form id="prasadForm">
+    <input type="text" id="name" placeholder="Your Name" required />
+    <textarea id="prayer" placeholder="Your Prayer or Wish" required></textarea>
+    <button type="submit">🙏 Offer Prasad</button>
+  </form>
+  <div id="thankYou" class="hidden">🌺 Your Prasad has been offered to Sai Baba 🙏</div>
+</section>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">▲</button>
+
+  <script src="js/main.js"></script>
+  <!-- 🚖 Floating Cab Service Button -->
+<a href="https://wa.me/919766478365?text=Namaste%20I%20want%20to%20book%20a%20cab%20from%20Shirdi%20🙏"
+   class="floating-cab-btn" target="_blank" aria-label="Book Cab on WhatsApp">
+  🚖 Click for Cab
+</a>
+<section id="aartis" class="section aartis fade-in">...</section>
+<section id="nearby" class="section nearby fade-in">...</section>
+<section id="contact" class="section contact fade-in">...</section>
+
+<!-- 🌐 Floating Icons Bar -->
+<!-- 🌸 Elegant Floating Icons Bar -->
+<div class="floating-icons elegant-bar">
+  <a href="https://wa.me/919766478365?text=Namaste%20I%20want%20to%20book%20a%20cab%20from%20Shirdi%20🙏" 
+     class="icon cab" target="_blank" title="Cab Service">
+    <i class="fas fa-taxi"></i>
+  </a>
+  <a href="https://wa.me/919766478365?text=Namaste%20I%20want%20to%20book%20a%20cab%20from%20Shirdi%20🙏" 
+     class="icon whatsapp" target="_blank" title="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <a href="https://www.youtube.com/@Saibabadarshanliveshirdi/live" 
+     class="icon youtube" target="_blank" title="YouTube Live">
+    <i class="fab fa-youtube"></i>
+  </a>
+  <a href="https://www.instagram.com/saibaba_darshan_live?igsh=MThsOTdpN3RhNmVoeA==" 
+     class="icon instagram" target="_blank" title="Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://maps.app.goo.gl/4vZYh4EjybBg5T1K9" 
+     class="icon map" target="_blank" title="Directions">
+    <i class="fas fa-map-marked-alt"></i>
+  </a>
+
+</body>
+</html>
